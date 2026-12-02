@@ -3,9 +3,8 @@
 Start with the [product README](../README.md) for installation, requirements and a first command. This index links the usage guides, technical contracts, CI instructions and dated evidence available in this repository.
 
 ## Usage guides
-
+- [First-time Windows bootstrap](./README-first-setup.md)
 - [.NET SDK installation and global.json updates](../readmes/README-dotnet-and-global-dot-json.md): release checks, verified portable SDKs, optional images and backed-up SDK pins.
-
 - [Streaming, callbacks and results](../readmes/README-streaming.md): build business projections and interpret outcome, execution and completeness.
 - [Recall](../readmes/README-recall.md): capture native evidence explicitly and analyze it again without rerunning the command.
 - [Hosting and native transports](../readmes/README-hosting.md): choose engine hosting and understand pipes and PTY.
